@@ -22,11 +22,11 @@ page_id: home
 <h2 id="news">最新动态</h2>
 
 - **2026-10** &nbsp;担任 **[HAI-Q 2026](https://gai-hyperi.github.io/2026/HAI-Q.html)**（Hyper/Super AI Questions Initiative，GAI-HyperI 2026 公开活动）的 Organizer
-- **2026-10** &nbsp;**<span style="color: #1a73a8;">[即将举行]</span>** 将在 **[IEEE CyberSciTech 2026](https://cyber-science.org/2026/tutorial/)**（澳大利亚墨尔本，2026 年 11 月 9 日至 13 日）主讲 Tutorial "Full-Duplex Spoken Dialogue for Embodied AI: Applications in Virtual Avatars and Humanoid Robot Simulation"
+- **2026-10** &nbsp;在 **[IEEE CyberSciTech 2026](https://cyber-science.org/2026/tutorial/)**（澳大利亚墨尔本，2026 年 11 月 9 日至 13 日）主讲 Tutorial "Full-Duplex Spoken Dialogue for Embodied AI: Applications in Virtual Avatars and Humanoid Robot Simulation"
 - **2026-10** &nbsp;**<span style="color: #1a73a8;">[即将举行]</span>** 合著论文 "Multimodal Tsugaru-dialect spoken dialogue corpus with egocentric and exocentric perspectives" 被 **[PACLIC 2026](https://paclic2026.github.io/)**（台湾台北，2026 年 12 月 10 日至 12 日）录用
 - **2026-09** &nbsp;合著论文 "An Empirical Study for Effective LLM-Based Human-State Prediction from Physiological Data" 在 **[ACII 2026](https://acii-conf.net/2026/)**（墨西哥普埃布拉，2026 年 9 月 7 日至 10 日；Late-Breaking Results，收录于 ACIIW 论文集）发表
-- **2026-09** &nbsp;**<span style="color: #1a73a8;">[即将举行]</span>** 合著论文 "Toward Human-State Inferability in LLM-Based Classification Using Multimodal Wearable Data" 被 **[GAI-HyperI 2026](https://gai-hyperi.github.io/)**（澳大利亚墨尔本，2026 年 11 月 9 日至 13 日）录用
-- **2026-07** &nbsp;**<span style="color: #1a73a8;">[即将举行]</span>** 合著论文 "Zero-Shot Dialogue Breakdown Detection in Human–Robot Spoken Interactions Using Multimodal Large Language Models" 被 **[APSIPA ASC 2026](https://www.apsipa2026.org/)**（泰国曼谷，2026 年 11 月 9 日至 12 日）录用
+- **2026-09** &nbsp;合著论文 "Toward Human-State Inferability in LLM-Based Classification Using Multimodal Wearable Data" 被 **[GAI-HyperI 2026](https://gai-hyperi.github.io/)**（澳大利亚墨尔本，2026 年 11 月 9 日至 13 日）录用
+- **2026-07** &nbsp;合著论文 "Zero-Shot Dialogue Breakdown Detection in Human–Robot Spoken Interactions Using Multimodal Large Language Models" 被 **[APSIPA ASC 2026](https://www.apsipa2026.org/)**（泰国曼谷，2026 年 11 月 9 日至 12 日）录用
 - **2026-07** &nbsp;合著论文 "Evaluating Cross-Video Emotion Recognition in EEG with Comparative Study and Factor Exploration" 被 **[IEEE SWC 2026](https://swc-ieee-2026.github.io/)**（意大利伦德，2026 年 9 月 7 日至 11 日）录用
 - **2026-04** &nbsp;入职名古屋大学信息学研究科，担任 **助教（Tenure-Track Assistant Professor）**
 

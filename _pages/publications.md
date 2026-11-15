@@ -21,6 +21,7 @@ Full records are also available on [Google Scholar](https://scholar.google.com/c
 
 <h2 id="international-conferences">International Conferences</h2>
 
+- **[C41]** Zhiying Huang, Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"Evaluating Cross-Video Emotion Recognition from EEG: A Comparative Study and Factor Exploration,"** in Proc. of the 2026 IEEE Smart World Congress (**SWC**), 2026. [[Paper](https://doi.org/10.1109/swc69865.2026.11764100)]
 - **[C40]** Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"An Empirical Study for Effective LLM-Based Human-State Prediction from Physiological Data,"** in Proc. of the 14th Int'l Conf. on Affective Computing and Intelligent Interaction Workshops and Demos (**ACIIW**), Late-Breaking Results, 2026. [[Paper](https://doi.org/10.1109/aciiw71585.2026.11712086)]
 - **[C39]** Nozomi Tsunoda, Lifei Wang, Maho Sato, <u>Ao Guo</u>, Jianhua Ma. **"Subject-independent Bio-signal Fear Estimation in VR Horror Scenarios: Cross-game Evaluation and Individual Difference Analysis,"** International Symposium on Affective Science and Engineering (ISASE), 2026. [[Paper](https://doi.org/10.5057/isase.2026-c000054)]
 - **[C38]** <u>Ao Guo</u>, Shota Mochizuki, Sanae Yamashita, Kenya Hoshimure, Jun Baba, Ryuichiro Higashinaka. **"A Comparative Study of Human-operated and AI-driven Guidance with a Teleoperated Mobile Robot,"** in Proc. of IJCNLP-AACL, 2025. [[Paper](https://aclanthology.org/2025.ijcnlp-long.87/)]
