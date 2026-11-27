@@ -22,6 +22,8 @@ page_id: publications
 
 <h2 id="international-conferences">国際会議（査読付き）</h2>
 
+- **[C43]** Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"Toward Human-State Inferability in LLM-Based Classification Using Multimodal Wearable Data,"** in Proc. of **GAI-HyperI** 2026.
+- **[C42]** Kira Murase, <u>Ao Guo</u>, Ryuichiro Higashinaka. **"Zero-Shot Dialogue Breakdown Detection in Human–Robot Spoken Interactions Using Multimodal Large Language Models,"** in Proc. of **APSIPA ASC** 2026.
 - **[C41]** Zhiying Huang, Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"Evaluating Cross-Video Emotion Recognition from EEG: A Comparative Study and Factor Exploration,"** in Proc. of IEEE **SWC** 2026. [[Paper](https://doi.org/10.1109/swc69865.2026.11764100)]
 - **[C40]** Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"An Empirical Study for Effective LLM-Based Human-State Prediction from Physiological Data,"** in Proc. of **ACIIW** 2026 (ACII Late-Breaking Results). [[Paper](https://doi.org/10.1109/aciiw71585.2026.11712086)]
 - **[C39]** Nozomi Tsunoda, Lifei Wang, Maho Sato, <u>Ao Guo</u>, Jianhua Ma. **"Subject-independent Bio-signal Fear Estimation in VR Horror Scenarios: Cross-game Evaluation and Individual Difference Analysis,"** International Symposium on Affective Science and Engineering (ISASE), 2026. [[論文](https://doi.org/10.5057/isase.2026-c000054)]
