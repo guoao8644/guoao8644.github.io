@@ -21,6 +21,7 @@ page_id: home
 
 <h2 id="news">お知らせ</h2>
 
+- **2026-11** &nbsp;共著論文「Operator–robot dialogue in teleoperated social robots: A long-duration field study of effects on boredom and conversational needs」が **[Computers in Human Behavior Reports](https://doi.org/10.1016/j.chbr.2026.101469)** に掲載
 - **2026-10** &nbsp;**[HAI-Q 2026](https://gai-hyperi.github.io/2026/HAI-Q.html)**（Hyper/Super AI Questions Initiative, GAI-HyperI 2026 の公開企画）のオーガナイザを務める
 - **2026-10** &nbsp;**[IEEE CyberSciTech 2026](https://cyber-science.org/2026/tutorial/)**（オーストラリア・メルボルン、2026 年 11 月 9〜13 日）にてチュートリアル「Full-Duplex Spoken Dialogue for Embodied AI: Applications in Virtual Avatars and Humanoid Robot Simulation」を実施
 - **2026-10** &nbsp;**<span style="color: #1a73a8;">[Upcoming]</span>** 共著論文「Multimodal Tsugaru-dialect spoken dialogue corpus with egocentric and exocentric perspectives」が **[PACLIC 2026](https://paclic2026.github.io/)**（台湾・台北、2026 年 12 月 10〜12 日）に採択

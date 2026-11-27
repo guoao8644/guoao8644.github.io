@@ -11,6 +11,7 @@ page_id: publications
 
 <h2 id="journals">期刊论文</h2>
 
+- **[J8]** Manato Uetake, Tomonori Kubota, Masaya Iwasaki, Shota Mochizuki, Sanae Yamashita, <u>Ao Guo</u>, Kenya Hoshimure, Jun Baba, Ryuichiro Higashinaka, Satoshi Sato, Kohei Ogawa. **"Operator–robot dialogue in teleoperated social robots: A long-duration field study of effects on boredom and conversational needs,"** *Computers in Human Behavior Reports*, 2026. [[论文](https://doi.org/10.1016/j.chbr.2026.101469)]
 - **[J7]** <u>Ao Guo</u>, Atsumoto Ohashi, Ryu Hirai, Yuya Chiba, Yuiko Tsunomori, Ryuichiro Higashinaka. **"User Personality and its Influence on the Performance of Pipeline and End-to-end Task-oriented Dialogue Systems,"** *Scientific Reports*, 2025. [[论文](https://doi.org/10.1038/s41598-025-07101-7)]
 - **[J6]** <u>Ao Guo</u>, Ryu Hirai, Atsumoto Ohashi, Yuya Chiba, Yuiko Tsunomori, Ryuichiro Higashinaka. **"Personality Prediction from Task-oriented and Open-domain Human–machine Dialogues,"** *Scientific Reports*, 2024. [[论文](https://doi.org/10.1038/s41598-024-53989-y)]
 - **[J5]** Jiaoman Du, Jiandong Zhou, Xiang Li, Lei Li, <u>Ao Guo</u>. **"Integrated Self-driving Travel Scheme Planning,"** *International Journal of Production Economics*, 2021. [[论文](https://www.sciencedirect.com/science/article/abs/pii/S0925527320303133)]
