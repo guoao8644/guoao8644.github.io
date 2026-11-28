@@ -68,6 +68,7 @@ Full records are also available on [Google Scholar](https://scholar.google.com/c
 
 <h2 id="domestic-conferences">Domestic Conferences</h2>
 
+- **[D11]** 佐藤志貴, <u>郭傲</u>, 岩田伸治, 西川寛之, 邊土名朝飛, 守屋彰二, 森大河, 楊潔, 菊池浩史, 佐々木裕多, 児玉貴志, 斉志揚, 津田太郎, 劉超然, 栗田修平, 牧野遼作, 宇佐美まゆみ, 高橋哲朗, 東中竜一郎. 「対話システムライブコンペティション8」人工知能学会 第108回 言語・音声理解と対話処理研究会 (SIG-SLUD), 2026. [[Paper](https://doi.org/10.11517/jsaislud.108.0_19)]
 - **[D10]** 阪井瞭介, Jiang Shuting, <u>郭傲</u>, 高道慎之介, 小川哲司, 東中竜一郎. 「一人称・三人称視点対話収録システムとエゴセントリック津軽弁音声対話コーパスの構築」言語処理学会 第32回年次大会 (NLP2026), 2026. [[Paper](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/P4-9.pdf)]
 - **[D9]** 江舒婷, <u>郭傲</u>, 青木剛, 中西美和, 東中竜一郎. 「フォーカシング対話の収集とLLMを用いたEXPスケールの自動評定」言語処理学会 第32回年次大会 (NLP2026), 2026. [[Paper](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/P3-22.pdf)]
 - **[D8]** 植竹眞斗, 窪田智徳, 岩﨑雅矢, 望月翔太, 山下紗苗, <u>郭傲</u>, 星牟禮健也, 馬場惇, 東中竜一郎, 佐藤理史. 「操作者と操作対象ロボットとの対話により長時間操作の退屈感を低減する遠隔操作システムの開発」人工知能学会全国大会 (JSAI2025), 2025. [[Paper](https://doi.org/10.11517/pjsai.jsai2025.0_3q6gs802)]
