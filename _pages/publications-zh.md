@@ -22,6 +22,7 @@ page_id: publications
 
 <h2 id="international-conferences">国际会议</h2>
 
+- **[C44]** Ryosuke Sakai, Shuting Jiang, <u>Ao Guo</u>, Shinnosuke Takamichi, Tetsuji Ogawa, Ryuichiro Higashinaka. **"Multimodal Japanese Tsugaru-dialect spoken dialogue corpus with egocentric and exocentric perspectives,"** in Proc. of **PACLIC** 2026.
 - **[C43]** Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"Toward Human-State Inferability in LLM-Based Classification Using Multimodal Wearable Data,"** in Proc. of IEEE **CyberSciTech** 2026 (GAI-HyperI Symposium).
 - **[C42]** Kira Murase, <u>Ao Guo</u>, Ryuichiro Higashinaka. **"Zero-Shot Dialogue Breakdown Detection in Human–Robot Spoken Interactions Using Multimodal Large Language Models,"** in Proc. of **APSIPA ASC** 2026.
 - **[C41]** Zhiying Huang, Lifei Wang, <u>Ao Guo</u>, Jianhua Ma. **"Evaluating Cross-Video Emotion Recognition from EEG: A Comparative Study and Factor Exploration,"** in Proc. of IEEE **SWC** 2026. [[论文](https://doi.org/10.1109/swc69865.2026.11764100)]
