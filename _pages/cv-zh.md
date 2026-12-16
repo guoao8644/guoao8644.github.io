@@ -21,6 +21,7 @@ page_id: cv
 
 <h2 id="honors-and-awards">荣誉奖项</h2>
 
+- **2026** &nbsp;&nbsp;Award for Excellence in Hyper-Intelligence（Early Career Researcher Award），IEEE Hyper-Intelligence 技术委员会（HITC）
 - **2025** &nbsp;&nbsp;Best Paper Nominee，SIGDIAL 第 26 届年会
 - **2024** &nbsp;&nbsp;杰出论文奖（Outstanding Paper Award），IEEE 第 9 届国际信息科学与技术大会（CyberSciTech）
 - **2023** &nbsp;&nbsp;杰出论文奖，IEEE 第 16 届网络、物理与社会计算国际会议（CPSCom）

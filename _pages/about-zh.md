@@ -21,6 +21,7 @@ page_id: home
 
 <h2 id="news">最新动态</h2>
 
+- **2026-12** &nbsp;**<span style="color: #1a73a8;">[即将举行]</span>** 荣获 **2026 IEEE HITC Award for Excellence in Hyper-Intelligence (Early Career Researcher Award)**（颁奖典礼：**[IEEE AI for Science Congress 2026](https://ieee-ai-for-science.org/2026/)**，马来西亚吉隆坡，2026 年 12 月 29 日）
 - **2026-11** &nbsp;合著论文 "Operator–robot dialogue in teleoperated social robots: A long-duration field study of effects on boredom and conversational needs" 在 **[Computers in Human Behavior Reports](https://doi.org/10.1016/j.chbr.2026.101469)** 发表
 - **2026-10** &nbsp;担任 **[HAI-Q 2026](https://gai-hyperi.github.io/2026/HAI-Q.html)**（Hyper/Super AI Questions Initiative，GAI-HyperI 2026 公开活动）的 Organizer
 - **2026-10** &nbsp;在 **[IEEE CyberSciTech 2026](https://cyber-science.org/2026/tutorial/)**（澳大利亚墨尔本，2026 年 11 月 9 日至 13 日）主讲 Tutorial "Full-Duplex Spoken Dialogue for Embodied AI: Applications in Virtual Avatars and Humanoid Robot Simulation"

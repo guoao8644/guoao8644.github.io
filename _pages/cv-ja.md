@@ -21,6 +21,7 @@ page_id: cv
 
 <h2 id="honors-and-awards">受賞</h2>
 
+- **2026** &nbsp;&nbsp;Award for Excellence in Hyper-Intelligence (Early Career Researcher Award), IEEE Technical Committee on Hyper-Intelligence (HITC)
 - **2025** &nbsp;&nbsp;Best Paper Nominee, 26th Annual Meeting of SIGDIAL
 - **2024** &nbsp;&nbsp;Outstanding Paper Award, 9th IEEE Int'l Conf. on Cyber Science and Technology
 - **2023** &nbsp;&nbsp;Outstanding Paper Award, 16th IEEE Int'l Conf. on Cyber, Physical and Social Computing

@@ -24,6 +24,7 @@ Contact: [guo@i.nagoya-u.ac.jp](mailto:guo@i.nagoya-u.ac.jp) &nbsp;·&nbsp; [Goo
 
 <h2 id="news">News</h2>
 
+- **2026-12** &nbsp;**<span style="color: #1a73a8;">[Upcoming]</span>** Received the **2026 IEEE HITC Award for Excellence in Hyper-Intelligence (Early Career Researcher Award)**; award ceremony at **[IEEE AI for Science Congress 2026](https://ieee-ai-for-science.org/2026/)** (Kuala Lumpur, Malaysia, December 29, 2026)
 - **2026-11** &nbsp;Co-authored paper "Operator–robot dialogue in teleoperated social robots: A long-duration field study of effects on boredom and conversational needs" published in **[Computers in Human Behavior Reports](https://doi.org/10.1016/j.chbr.2026.101469)**
 - **2026-10** &nbsp;Serving as Organizer of **[HAI-Q 2026](https://gai-hyperi.github.io/2026/HAI-Q.html)** (Hyper/Super AI Questions Initiative), an open event in GAI-HyperI 2026
 - **2026-10** &nbsp;Tutorial "Full-Duplex Spoken Dialogue for Embodied AI: Applications in Virtual Avatars and Humanoid Robot Simulation" given at **[IEEE CyberSciTech 2026](https://cyber-science.org/2026/tutorial/)**, Melbourne, Australia, November 9–13, 2026
